@@ -1,4 +1,4 @@
-# LangGraph Deployment Kit
+# Home
 
 Welcome to the LangGraph Deployment Kit Wiki!
 
